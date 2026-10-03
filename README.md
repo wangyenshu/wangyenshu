@@ -12,4 +12,3 @@ Pinned Repository:
 - https://github.com/wangyenshu/CoCoA-wasm
 - https://github.com/wangyenshu/KASH3-in-Browser
 - https://github.com/wangyenshu/feeds
-- https://github.com/wangyenshu/emscripten-forge-recipe-archived-readonly-2026-07-22
