@@ -1,6 +1,6 @@
 Hi! Here is my [academic homepage][https://wangyenshu.github.io/wangyenshu].
 
-[https://wangyenshu.github.io/wangyenshu]: https://%77%61%6e%67%79%65%6e%73%68%75.%67%69%74%68%75%62.%69%6f/%77%61%6e%67%79%61%6e%73%68%75/
+[https://wangyenshu.github.io/wangyenshu]: https://wangyenshu.github.io/wangyanshu/
 
 Contact me by `<GitHub username>@outlook.com`.
 
